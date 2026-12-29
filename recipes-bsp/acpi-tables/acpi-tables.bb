@@ -20,6 +20,9 @@ SRC_URI = "\
 B = "${UNPACKDIR}/acpi-tables"
 S = "${UNPACKDIR}"
 
+
+SYSTEMD_SERVICE:${PN} = "acpi-tables.service"
+
 inherit deploy
 
 RDEPENDS:${PN}:edison = "libgpiod-tools"
